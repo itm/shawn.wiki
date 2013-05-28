@@ -1,7 +1,4 @@
-## Shawn 
-
-### Contributing to the wiki 
-If you want to contribute to this wiki, please log in as user "public" with password "1234" (Spam protection).
+## Shawn
 
 ### First Steps 
 
@@ -53,11 +50,6 @@ If you want to contribute to this wiki, please log in as user "public" with pass
 * [How to install iSense Shawn](How to install iSense Shawn)
 * [How to install iSense with web compile](How to install iSense with web compile)
 * [How to use iSense with MPS430](How to use iSense with MPS430)
-
-## Using this Wiki 
-
-* [http://meta.wikimedia.org/wiki/Hilfe:Handbuch German Wiki Handbuch]
-* [http://meta.wikimedia.org/wiki/Help:Editor English Wiki Tutorial]
 
 ## Scientific References / Reference Projects 
 Please visit [References](References) for scientific references and reference projects.
