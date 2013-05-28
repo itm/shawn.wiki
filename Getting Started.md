@@ -1,0 +1,15 @@
+__TOC__
+
+In *Getting Started*, the usage of the simulator Shawn is
+introduced. Beginning with a rudimental example that only consists of
+the leastwise needed commands, a complex and much more meaningful
+example is developed step by step afterwards. In each step, different
+features of Shawn are used.
+
+[The first simulation](The first simulation)
+
+[Extending the first simulation](Extending the first simulation)
+
+[Visualization: Seeing what happens](Visualization: Seeing what happens)
+
+[Advanced Topics](Advanced Topics)
