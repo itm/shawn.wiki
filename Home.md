@@ -2,39 +2,39 @@
 
 ### First Steps 
 
-* [Shawn Introduction](Shawn Introduction) 
-* [Installation Guide](Installation Guide)
-* [Getting Started](Getting Started)
-* [Extending Shawn](Extending Shawn)
-* [Using Shawn as a library](Using Shawn as a library)
+* [Shawn Introduction](wiki/Shawn Introduction) 
+* [Installation Guide](wiki/Installation Guide)
+* [Getting Started](wiki/Getting Started)
+* [Extending Shawn](wiki/Extending Shawn)
+* [Using Shawn as a library](wiki/Using Shawn as a library)
 
-* [Using JShawn](JShawn) 
+* [Using JShawn](wiki/JShawn) 
 
 ### Tutorials 
-* [Shawn in 3 days](Shawn in 3 days)
+* [Shawn in 3 days](wiki/Shawn in 3 days)
 
-* [Common Tasks](Common Tasks)
+* [Common Tasks](wiki/Common Tasks)
 
-* [Introducing Randomness](Random Variable)
+* [Introducing Randomness](wiki/Random Variable)
 
 ### Modules/Applications 
-* [External Application](External Application) (write an own Shawn module, and create it by linking a pre-compiled Shawn library)
+* [External Application](wiki/External Application) (write an own Shawn module, and create it by linking a pre-compiled Shawn library)
 
-* [Testbedservice](Testbedservice) (connect Shawn to the [http://www.wisebed.eu Wisebed] infrastructure)
+* [Testbedservice](wiki/Testbedservice) (connect Shawn to the [http://www.wisebed.eu Wisebed] infrastructure)
 
-* [TraCI](TraCI)
+* [TraCI](wiki/TraCI)
 
-* [VANET](VANET) (simulate the information flow in a vehicular network)
+* [VANET](wiki/VANET) (simulate the information flow in a vehicular network)
 
-* [Visualization](Visualization) (visualize your simulations by creating images, live views of the network, etc.)
+* [Visualization](wiki/Visualization) (visualize your simulations by creating images, live views of the network, etc.)
 
-* [WiseML](WiseML) (read and write [http://www.wisebed.eu/index.php/documents/36-documents/106-wiseml-documents WiseML files])
+* [WiseML](wiki/WiseML) (read and write [http://www.wisebed.eu/index.php/documents/36-documents/106-wiseml-documents WiseML files])
 
 ### Debugging 
 
-* [GDB](GDB) (To look where and maybe why your program crashes)
-* [Valgrind](Valgrind) (To hunt down memory leaks and other hard-to-find bugs)
-* [Git](Git) (Support for [http://git.or.cz git] users)
+* [GDB](wiki/GDB) (To look where and maybe why your program crashes)
+* [Valgrind](wiki/Valgrind) (To hunt down memory leaks and other hard-to-find bugs)
+* [Git](wiki/Git) (Support for [http://git.or.cz git] users)
 
 ### Support 
 
@@ -43,13 +43,13 @@
 
 ## iSense 
 
-* [iSense hardware](iSense hardware)
-* [iSense software](iSense software)
-* [iSense application development](iSense application development)
-* [Simulating Pacemate and iSense applications using Shawn](iSense Shawn)
-* [How to install iSense Shawn](How to install iSense Shawn)
-* [How to install iSense with web compile](How to install iSense with web compile)
-* [How to use iSense with MPS430](How to use iSense with MPS430)
+* [iSense hardware](wiki/iSense hardware)
+* [iSense software](wiki/iSense software)
+* [iSense application development](wiki/iSense application development)
+* [Simulating Pacemate and iSense applications using Shawn](wiki/iSense Shawn)
+* [How to install iSense Shawn](wiki/How to install iSense Shawn)
+* [How to install iSense with web compile](wiki/How to install iSense with web compile)
+* [How to use iSense with MPS430](wiki/How to use iSense with MPS430)
 
 ## Scientific References / Reference Projects 
-Please visit [References](References) for scientific references and reference projects.
+Please visit [References](wiki/References) for scientific references and reference projects.
