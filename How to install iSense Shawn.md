@@ -10,16 +10,16 @@ If you haven't installed cygwin, java or a svn client, please refer to the guide
 
 ### Generate Shawn makefile for iSense Shawn 
 
-# Go to *Shawn/buildfiles* in cygwin shell (e.g.: cd  /cygdrive/c/Dokumente und Einstellungen/Peter/Eigene Dateien/iSense/shawn/buildfiles)
-# Call “ccmake ../src”
-# Press “c” to configure
-# Go down to line “BUILD_LIB_WITH_MAIN” and press “enter” to turn it to “ON”.
-# Go down to line “CMAKE_BUILD_TYPE” and set it to “RelWithDebInfo” or “Release” (smaller file).
-# Go down to line “CONFIGURE_APPS” and press “enter” to turn it to “ON”.
-# Go down to line “MODULE_APPS_ISENSE” and press “enter” to turn it to “ON”.
-# The remaining settings should be set according to your needs.
-# Press “c” again afterwards. 
-# To generate press “g” now.
+* Go to *Shawn/buildfiles* in cygwin shell (e.g.: cd  /cygdrive/c/Dokumente und Einstellungen/Peter/Eigene Dateien/iSense/shawn/buildfiles)
+* Call “ccmake ../src”
+* Press “c” to configure
+* Go down to line “BUILD_LIB_WITH_MAIN” and press “enter” to turn it to “ON”.
+* Go down to line “CMAKE_BUILD_TYPE” and set it to “RelWithDebInfo” or “Release” (smaller file).
+* Go down to line “CONFIGURE_APPS” and press “enter” to turn it to “ON”.
+* Go down to line “MODULE_APPS_ISENSE” and press “enter” to turn it to “ON”.
+* The remaining settings should be set according to your needs.
+* Press “c” again afterwards. 
+* To generate press “g” now.
 
 compile shawn by typing 
 	make
