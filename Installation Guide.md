@@ -34,7 +34,8 @@ You can download TortoiseSVN here:
 
 ##### Download Shawn source code 
 * Open your Windows explorer and create a new folder named Shawn somewhere on your disk. Note that the path name must not contain any spaces.
-* If you have installed TortoiseSVN, right-click on your Shawn-folder, select `SVN Checkout`, and use https://shawn.svn.sourceforge.net/svnroot/shawn as the URL for *URL of repository* as shown in Figure XXX. 
+* If you have installed TortoiseSVN, right-click on your Shawn-folder, select `SVN Checkout`, and use https://svn.code.sf.net/p/shawn/code as the URL for *URL of repository* as shown in Figure XXX.
+
 ![svn_checkout.png](img/svn_checkout.png)
 
 ##### Generate makefile 
