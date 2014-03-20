@@ -162,7 +162,7 @@ While Shawn itself doesn't need any additional libraries, some of it's configura
 Call `sudo apt-get install libcairo-ocaml-dev`
 
 ###### Enabling Boost on Ubuntu 
-Call `sudo apt-get install libboost-regex1.40-dev libboost-thread1.40-dev libboost-system1.40-dev`
+Call `sudo apt-get install libboost-regex1.54-dev libboost-thread1.54-dev libboost-system1.54-dev`
 
 ###### Enabling GLUT on Ubuntu 
 Call `sudo apt-get install liblablgl-ocaml-dev`
