@@ -80,7 +80,7 @@ After starting the simulation with a maximum of 50 simulation rounds,
 results. An example is shown in Figure
 XXX.
 
-![gs_viz_sim01.png](img/gs_viz_sim01.png)
+![Gs_viz_sim01.png](img/Gs_viz_sim01.png)
 
 First, *localization_evaluation* prints the used algorithms (the
 ones we have written into the configuration file). Then, it prints
@@ -128,9 +128,9 @@ there is the file *topology.ps* in the current folder that
 contains the pages as shown in Figure XXX.
 
 {| align="center"
-| ![gs_viz_sim02.png](img/gs_viz_sim02.png)
-| ![gs_viz_sim03.png](img/gs_viz_sim03.png)
-| ![gs_viz_sim04.png](img/gs_viz_sim04.png)
+| ![Gs_viz_sim02.png](img/Gs_viz_sim02.png)
+| ![Gs_viz_sim03.png](img/Gs_viz_sim03.png)
+| ![Gs_viz_sim04.png](img/Gs_viz_sim04.png)
 |}
 
 The black circles represent the *anchors* (nodes that know their
@@ -170,7 +170,7 @@ more accurate values than *MinMax*. Look at the result of the
 simulation shown in Figure
 XXX.
 
-![gs_viz_sim05.png](img/gs_viz_sim05.png)
+![Gs_viz_sim05.png](img/Gs_viz_sim05.png)
 
 The most important difference is the average absolute distance from
 real position which dropped from 6.24693 to 3.7946 (or 44.6209\% to
@@ -179,9 +179,9 @@ improvement. Figure XXX shows the result from
 the visualization.
 
 {| align="center"
-| ![gs_viz_sim06.png](img/gs_viz_sim06.png)
-| ![gs_viz_sim07.png](img/gs_viz_sim07.png)
-| ![gs_viz_sim08.png](img/gs_viz_sim08.png)
+| ![Gs_viz_sim06.png](img/Gs_viz_sim06.png)
+| ![Gs_viz_sim07.png](img/Gs_viz_sim07.png)
+| ![Gs_viz_sim08.png](img/Gs_viz_sim08.png)
 |}
 
 As a result of using the alternative algorithms *SumDist* and
@@ -225,7 +225,7 @@ with
 Then, the resulting simulation looks as shown in Figure
 XXX.
 
-![gs_viz_sim09.png](img/gs_viz_sim09.png)
+![Gs_viz_sim09.png](img/Gs_viz_sim09.png)
 
 The average absolute distance error raised to 6.63457 (or 47.3898 in
 percent of communication range), and thus even exceeds the results
@@ -323,16 +323,16 @@ Create the following configuration file:
 Running this configuration in Shawn results in Figure
 XXX.
 
-![gs_viz_sim10.png](img/gs_viz_sim10.png)
+![Gs_viz_sim10.png](img/Gs_viz_sim10.png)
 
 
 The corresponding visualization is shown in Figure
 XXX.
 
 {| align="center"
-| ![gs_viz_sim11.png](img/gs_viz_sim11.png)
-| ![gs_viz_sim12.png](img/gs_viz_sim12.png)
-| ![gs_viz_sim13.png](img/gs_viz_sim13.png)
+| ![Gs_viz_sim11.png](img/Gs_viz_sim11.png)
+| ![Gs_viz_sim12.png](img/Gs_viz_sim12.png)
+| ![Gs_viz_sim13.png](img/Gs_viz_sim13.png)
 |}
 
 The nodes have been populated randomly in the specified area, because
@@ -349,7 +349,7 @@ The result is visualized in Figure
 XXX.
 
 {| align="center"
-| ![gs_viz_sim14.png](img/gs_viz_sim14.png)
-| ![gs_viz_sim15.png](img/gs_viz_sim15.png)
-| ![gs_viz_sim16.png](img/gs_viz_sim16.png)
+| ![Gs_viz_sim14.png](img/Gs_viz_sim14.png)
+| ![Gs_viz_sim15.png](img/Gs_viz_sim15.png)
+| ![Gs_viz_sim16.png](img/Gs_viz_sim16.png)
 |}
