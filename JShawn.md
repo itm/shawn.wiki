@@ -80,8 +80,8 @@ from the main Shawn directory:
 The result can be seen here.
 
 {| align="center"
-| ![jshawn02.png](img/jshawn02.png)
-| ![jshawn01.png](img/jshawn01.png)
+| ![Jshawn02.png](img/Jshawn02.png)
+| ![Jshawn01.png](img/Jshawn01.png)
 |}
 *'Running JShawn with the HelloWorld example.*'
 
@@ -179,8 +179,8 @@ topologies, named *topo1.ps* to *topo10.ps*. Two
 examples are shown in Figure XXX.
 
 {| align="center"
-| ![jshawn03.png](img/jshawn03.png)
-| ![jshawn04.png](img/jshawn04.png)
+| ![Jshawn03.png](img/Jshawn03.png)
+| ![Jshawn04.png](img/Jshawn04.png)
 |}
 
 Next, we will change the script to populate the nodes on a
@@ -194,6 +194,6 @@ XXX shows two examples, one with a spacing
 of 5, the other one with a spacing of 9.
 
 {| align="center"
-| ![jshawn05.png](img/jshawn05.png)
-| ![jshawn06.png](img/jshawn06.png)
+| ![Jshawn05.png](img/Jshawn05.png)
+| ![Jshawn06.png](img/Jshawn06.png)
 |}
