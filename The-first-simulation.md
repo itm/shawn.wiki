@@ -8,7 +8,7 @@ you execute the binary in your preferred shell, the following screen
 (or a similar one, depending on the applications you have enabled) can
 be seen in Figure XXX.
 
-![gs_first_sim01.png](img/gs_first_sim01.png)
+![Gs_first_sim01.png](img/Gs_first_sim01.png)
 
 For this section, it is essential that you enabled the Examples
 application when configured shawn using ccmake earlier. The line
@@ -37,7 +37,7 @@ such as edge model, communication model, and the communication radius
 as previously described in Section XXX. Then, the
 screen looks like Figure XXX.
 
-![gs_first_sim02.png](img/gs_first_sim02.png)
+![Gs_first_sim02.png](img/Gs_first_sim02.png)
 
 Note that executing a task follows a recurrent process. First,
 *Simulation: Running task 'name_of_task*' is printed. Then,
@@ -57,7 +57,7 @@ The command adds 800 processors of type *HelloWorld* in a
 rectangular part of the world (here of size 25x25), as shown in Figure
 XXX.
 
-![gs_first_sim03.png](img/gs_first_sim03.png)
+![Gs_first_sim03.png](img/Gs_first_sim03.png)
 
 
 At last, the simulation must be started with the following command:
@@ -72,8 +72,8 @@ we would advise to set this parameter in each simulation to avoid
 perpetual runs. However, starting the simulation should look similar
 to the screens in Figure XXX.
 
-![gs_first_sim04.png](img/gs_first_sim04.png)
-![gs_first_sim05.png](img/gs_first_sim05.png)
+![Gs_first_sim04.png](img/Gs_first_sim04.png)
+![Gs_first_sim05.png](img/Gs_first_sim05.png)
 *'Running the First Application.*'
 
 First, all nodes print out from whom they received a message. For
