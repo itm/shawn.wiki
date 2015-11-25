@@ -24,7 +24,7 @@ value). However, running this example by also using the *time*
 command in Linux that shows how long processes ran ends up as shown in
 Figure XXX.
 
-![gs_extend_sim01.png](img/gs_extend_sim01.png)
+![Gs_extend_sim01.png](img/Gs_extend_sim01.png)
 
 The execution took approximately 12 seconds, and should have run
 straight through, but with a noticeable delay after running the task
@@ -40,7 +40,7 @@ edge model *list* instead of *simple*):
 
 The result is shown in Figure XXX.
 
-![gs_extend_sim02.png](img/gs_extend_sim02.png)
+![Gs_extend_sim02.png](img/Gs_extend_sim02.png)
 
 The execution took approximately 7 seconds, and thus was 4 seconds
 faster than the one with the simple edge model. As you may have
@@ -145,7 +145,7 @@ simulation task that collects the information from
 *chain_transm_model* and prints it out. The result of running
 Shawn is shown in Figure XXX.
 
-![gs_extend_sim03.png](img/gs_extend_sim03.png)
+![Gs_extend_sim03.png](img/Gs_extend_sim03.png)
 
 After the already known output of the *connectivity* task there
 is the result of *dump_ transmission_stats*. It shows that
@@ -195,7 +195,7 @@ probability of 0.1. If not dropped, the message is given to the
 at the result shown in Figure
 XXX.
 
-![gs_extend_sim04.png](img/gs_extend_sim04.png)
+![Gs_extend_sim04.png](img/Gs_extend_sim04.png)
 
 As a result of using the same seed as before, the same scenario as
 before was simulated. This is indicated by the same average
