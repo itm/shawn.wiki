@@ -2,23 +2,23 @@
 
 ### First Steps 
 
-* [Shawn Introduction](wiki/Shawn Introduction) 
-* [Installation Guide](wiki/Installation Guide)
-* [Getting Started](wiki/Getting Started)
-* [Extending Shawn](wiki/Extending Shawn)
-* [Using Shawn as a library](wiki/Using Shawn as a library)
+* [Shawn Introduction](wiki/Shawn-Introduction) 
+* [Installation Guide](wiki/Installation-Guide)
+* [Getting Started](wiki/Getting-Started)
+* [Extending Shawn](wiki/Extending-Shawn)
+* [Using Shawn as a library](wiki/Using-Shawn-as-a-library)
 
 * [Using JShawn](wiki/JShawn) 
 
 ### Tutorials 
-* [Shawn in 3 days](wiki/Shawn in 3 days)
+* [Shawn in 3 days](wiki/Shawn-in-3-days)
 
-* [Common Tasks](wiki/Common Tasks)
+* [Common Tasks](wiki/Common-Tasks)
 
-* [Introducing Randomness](wiki/Random Variable)
+* [Introducing Randomness](wiki/Random-Variable)
 
 ### Modules/Applications 
-* [External Application](wiki/External Application) (write an own Shawn module, and create it by linking a pre-compiled Shawn library)
+* [External Application](wiki/External-Application) (write an own Shawn module, and create it by linking a pre-compiled Shawn library)
 
 * [Testbedservice](wiki/Testbedservice) (connect Shawn to the [http://www.wisebed.eu Wisebed] infrastructure)
 
