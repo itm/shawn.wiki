@@ -1,18 +1,17 @@
 ## Session 1: Shawn Installation (on Windows) 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session1.pdf Session1.pdf]
+[Session1.pdf](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session1.pdf)
 
 
 ## Session 2: Shawn Configuration 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session2.pdf Session2.pdf]
+[Session2.pdf](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session2.pdf)
 
 
 ## Session 3: Distributed Programming 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session3.pdf Session3.pdf]
+[Session3.pdf](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session3.pdf)
 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template3.zip Exercises Session 3: Template]
+[Session 3: Template](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template3.zip)
 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution3.zip Exercises Session 3: Solution]
-
+[Exercises Session 3: Solution](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution3.zip)
 
 ## Session 4: Controlling the Simulation 
 [http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session4.pdf Session4.pdf]
