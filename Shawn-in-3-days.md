@@ -13,25 +13,26 @@
 
 [Exercises Session 3: Solution](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution3.zip)
 
+
 ## Session 4: Controlling the Simulation 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session4.pdf Session4.pdf]
+[Session4.pdf](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session4.pdf)
 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template4.zip Exercises Session 4: Template]
+[Exercises Session 4: Template](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template4.zip)
 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution4.zip Exercises Session 4: Solution]
+[Exercises Session 4: Solution](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution4.zip)
 
 
 ## Session 5: Physical Environment... and Logging
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session5.pdf Session5.pdf]
+[Session5.pdf](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session5.pdf)
 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template5.zip Exercises Session 5: Template]
+[Exercises Session 5: Template](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template5.zip)
 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution5.zip Exercises Session 5: Solution]
+[Exercises Session 5: Solution](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution5.zip)
 
 
 ## Session 6: Visualization and Mobility 
-[http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session6.pdf Session6.pdf]
+[Session6.pdf](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/session6.pdf)
 
-[http://www.ibr.cs.tu-bs.de/brinkm/ws08/template6.zip Exercises Session 6: Template]
+[Exercises Session 6: Template](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/template6.zip)
 
-[http://www.ibr.cs.tu-bs.de/brinkm/ws08/solution6.zip Exercises Session 6: Solution]
+[Exercises Session 6: Solution](http://www.ibr.cs.tu-bs.de/users/brinkm/ws08/solution6.zip)
