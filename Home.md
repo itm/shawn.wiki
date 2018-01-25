@@ -2,11 +2,11 @@
 
 ### First Steps 
 
-* [Shawn Introduction](../Shawn-Introduction) 
+* [Shawn Introduction](Shawn-Introduction) 
 * [Installation Guide](https://github.com/itm/shawn/wiki/Installation-Guide)
-* [Getting Started](../Getting-Started)
-* [Extending Shawn](../Extending-Shawn)
-* [Using Shawn as a library](../Using-Shawn-as-a-library)
+* [Getting Started](Getting-Started)
+* [Extending Shawn](Extending-Shawn)
+* [Using Shawn as a library](Using-Shawn-as-a-library)
 
 * [Using JShawn](../JShawn) 
 
