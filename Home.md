@@ -56,6 +56,6 @@ Please visit [References](../References) for scientific references and reference
 
 ## Run in docker image
 * [lsfiege/shawn-core](https://hub.docker.com/r/lsfiege/shawn-core/)
-Only needs to map shawn directory into volume. 
+Image with all dependencies installed for run shawn. Only needs to map shawn directory into volume. 
 Example: 
 `docker run -ti --name shawn-core -p 8080:80 -v /local/path/to/shawn:/container/path/to/shawn lsfiege/shawn-core bash`
