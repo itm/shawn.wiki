@@ -6,7 +6,7 @@ the leastwise needed commands, a complex and much more meaningful
 example is developed step by step afterwards. In each step, different
 features of Shawn are used.
 
-* [The first simulation](../The-first-simulation)
+* [The first simulation](../wiki/The-first-simulation)
 
 * [Extending the first simulation](../Extending-the-first-simulation)
 
