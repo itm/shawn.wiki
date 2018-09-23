@@ -8,8 +8,8 @@ features of Shawn are used.
 
 * [The first simulation](../wiki/The-first-simulation)
 
-* [Extending the first simulation](../Extending-the-first-simulation)
+* [Extending the first simulation](../wiki/Extending-the-first-simulation)
 
-* [Visualization: Seeing what happens](../Visualization-Seeing-what-happens)
+* [Visualization: Seeing what happens](../wiki/Visualization-Seeing-what-happens)
 
-* [Advanced Topics](../Advanced-Topics)
+* [Advanced Topics](../wiki/Advanced-Topics)
