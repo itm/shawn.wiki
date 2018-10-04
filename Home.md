@@ -52,7 +52,7 @@
 * [How to use iSense with MPS430](How-to-use-iSense-with-MPS430)
 
 ## Scientific References / Reference Projects 
-Please visit [References](../References) for scientific references and reference projects.
+Please visit [References](../wiki/References) for scientific references and reference projects.
 
 ## Run in docker image
 * [lsfiege/shawn-core](https://hub.docker.com/r/lsfiege/shawn-core/)
